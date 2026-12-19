@@ -1,0 +1,2 @@
+Back up your existing site. Upload HTML files to the repository root and style.css into assets/. Keep your current contact.html and credentials.html if they have additional verified information. Review claims before publishing. All pages use the title Senior Network Engineer | Vinthan Jayaratnam. The job-seeking phrase has been removed.
+Cybersecurity is a separate page; the main homepage and primary portfolio emphasis remain network engineering. Upload cybersecurity.html to repository root and replace all HTML pages to update navigation consistently.
