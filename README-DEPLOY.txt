@@ -1,0 +1,1 @@
+Upload the four updated pages (index.html, experience.html, projects.html, skills.html) and assets/style.css to your repository. Preserve your existing credentials.html and contact.html if they contain information you wish to keep. Review all project claims before publishing. GitHub Pages should serve index.html from the repository root if configured.
