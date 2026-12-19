@@ -1,0 +1,21 @@
+/* Vinthan Jayaratnam | Premium enhancement layer
+   Load AFTER assets/css/style.css and portfolio-enhancements.css.
+   Safe to remove without changing content, image paths, or JavaScript. */
+:root{--lux-ink:#10272d;--lux-teal:#0e747b;--lux-gold:#c6a76a;--lux-paper:#f7f8f6;--lux-border:#dbe5e4}
+html{scroll-behavior:smooth}body{background:var(--lux-paper);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.site-header{background:rgba(13,39,45,.97);border-bottom:1px solid rgba(220,239,237,.15);box-shadow:0 8px 28px rgba(5,28,33,.13)}
+.site-header .brand{letter-spacing:.01em}.site-header .monogram{color:#bfe7e4}.site-header nav a{border-radius:7px;transition:background-color .2s,color .2s}.site-header nav a:hover,.site-header nav a[aria-current=page]{background:rgba(183,224,220,.15);color:#fff}
+.hero{position:relative;isolation:isolate;gap:clamp(2rem,4vw,4.5rem);align-items:center}.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 78% 30%,rgba(35,146,144,.13),transparent 42%);pointer-events:none}.hero h1{letter-spacing:-.055em;line-height:1.04}.hero-role{font-weight:700;letter-spacing:.03em}.hero-description{line-height:1.25}.hero-copy .eyebrow,.page-heading .eyebrow,.section-heading .eyebrow{letter-spacing:.17em;font-weight:800}
+.portrait{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;box-shadow:0 30px 65px rgba(6,38,42,.18);border:1px solid rgba(185,213,208,.35)}.portrait img{display:block;width:100%;height:auto;object-fit:cover}.portrait figcaption{backdrop-filter:blur(8px)}
+.proof-strip{border-top:1px solid var(--lux-border);border-bottom:1px solid var(--lux-border)}.proof-strip strong{font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.section,.project-section,.closing{scroll-margin-top:110px}.section-heading{gap:2rem}.section-heading h2,.page-heading h1,.feature-band h2{letter-spacing:-.04em;line-height:1.13}
+.cards,.delivery-grid,.skills-grid{gap:clamp(1rem,2vw,1.5rem)}.card,.delivery-card,.education-card,.contact-primary,.contact-details{border-radius:16px}.card,.delivery-card{border:1px solid var(--lux-border);box-shadow:0 9px 30px rgba(8,40,44,.045);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}.card h3,.delivery-card h3{letter-spacing:-.018em}.card-number{color:var(--lux-teal)}.tags li{border-radius:100px}
+@media(hover:hover){.card:hover,.delivery-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(8,40,44,.11);border-color:#a5d1cd}}
+.button{border-radius:9px;transition:transform .2s ease,box-shadow .2s ease}.button:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(8,40,44,.14)}.button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--lux-gold);outline-offset:3px}
+.feature-band{position:relative;overflow:hidden}.feature-band:after{content:'';position:absolute;width:320px;height:320px;border:1px solid rgba(190,223,218,.15);border-radius:50%;right:-100px;bottom:-180px;pointer-events:none}.band-list a{transition:padding-left .2s ease}.band-list a:hover{padding-left:12px}
+.timeline .job{position:relative}.job-date{font-variant-numeric:tabular-nums}.detail-list li{margin-bottom:.65rem;line-height:1.75}.credential-list li{padding-block:.85rem}.education-card{box-shadow:0 16px 36px rgba(8,40,44,.06)}
+.product-group{box-shadow:0 8px 24px rgba(8,40,44,.04)}.product-group[open]{border-color:#a6d1cd}.product-group>summary:hover{background:rgba(23,123,126,.045)}.product-item{border:1px solid rgba(12,108,113,.07)}.modern-item{border-left:3px solid var(--lux-gold)}
+.site-footer{border-top:3px solid var(--lux-gold)}.footer-links a{text-underline-offset:4px}
+@media(max-width:900px){.hero{gap:2rem}.site-header .nav-wrap{gap:1rem}}
+@media(max-width:640px){.hero{gap:1.5rem}.portrait{max-width:390px;margin-inline:auto}.page-heading{padding-bottom:1.5rem}.card,.delivery-card{border-radius:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.delivery-card,.button,.band-list a{transition:none!important;transform:none!important}}
