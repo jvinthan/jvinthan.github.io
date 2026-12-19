@@ -1,0 +1,10 @@
+Vendor reference sources (checked December 2026):
+Palo Alto PAN-OS 12.1 and PA-series: https://docs.paloaltonetworks.com/ngfw/release-notes/12-1/features-introduced-in-pan-os/authentication-features
+Fortinet hardware: https://docs.fortinet.com/product/fortigate/hardware?version_family=8.0
+Fortinet software: https://docs.fortinet.com/document/fortigate/7.6.2/fortios-release-notes/77880
+Cisco Secure Firewall 1200: https://www.cisco.com/c/en/us/products/collateral/security/firewalls/secure-firewall-1200-series-ds.html
+Cisco software versions: https://www.cisco.com/c/en/us/support/security/secure-firewall-1200-series/products-installation-and-configuration-guides-list.html
+Check Point Force: https://supportcenter.checkpoint.com/supportcenter/portal?solutionid=sk179432
+Juniper SRX: https://www.juniper.net/documentation/us/en/software/junos/release-notes/24.4/junos-release-notes-24.4r2/topics/new-features/srx-new-features-cover.html
+F5 BIG-IP: https://techdocs.f5.com/en-us/bigip-17-5-0/big-ip-release-notes/big-ip-general.html
+Other platform names are illustrative reference families; exact model/software combinations have not been independently verified.
