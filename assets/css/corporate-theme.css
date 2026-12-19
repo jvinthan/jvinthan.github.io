@@ -18,3 +18,6 @@ html{scroll-behavior:smooth}body{background:var(--corp-bg);color:#183246;-webkit
 @media(max-width:850px){.hero{gap:2rem}.nav-wrap{gap:1rem}.portrait{max-width:450px;margin-inline:auto}}
 @media(max-width:600px){.hero h1{font-size:clamp(2.7rem,12vw,4.2rem)}.portrait{max-width:380px}.section-heading{gap:1rem}.card,.delivery-card{border-radius:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.card,.delivery-card,.band-list a{transition:none!important;transform:none!important}}
+
+/* High-impact UX refinements */
+#primary-nav .nav-cv{background:#a8dedf;color:#0c2837!important;font-weight:800;border-radius:8px;margin-left:.5rem;padding:.55rem .8rem}#primary-nav .nav-cv:hover{background:#d5f1ed;color:#092a36!important}.case-line{font-size:.93rem;line-height:1.6;margin:.65rem 0}.case-line strong{color:#0b6473}.proof-artifact{background:#fff;border:1px solid #dbe6ed;border-radius:16px;padding:clamp(1rem,3vw,2rem);margin-top:3rem;box-shadow:0 14px 38px rgba(12,38,55,.06)}.proof-artifact figure{margin:1.5rem 0}.proof-artifact img{display:block;width:100%;height:auto;border-radius:10px}.proof-artifact figcaption{font-size:.84rem;color:#586b79;margin-top:.7rem}.proof-artifact p{max-width:80ch}@media(max-width:800px){#primary-nav .nav-cv{margin-left:0}}
